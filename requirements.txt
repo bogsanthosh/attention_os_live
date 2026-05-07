@@ -1,0 +1,12 @@
+streamlit
+pyautogui
+pillow
+pytesseract
+opencv-python
+langgraph
+langchain
+langchain-ollama
+python-dotenv
+pygetwindow
+streamlit-autorefresh
+google-generativeai
